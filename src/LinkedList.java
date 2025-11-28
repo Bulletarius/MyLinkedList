@@ -14,6 +14,18 @@ public class LinkedList {
         }
     }
 
+    public int get(int position){
+        int current = 0;
+        Node currentNode = head;
+        while(current != position){
+            currentNode = currentNode.next;
+            current++;
+        }
+        return currentNode.value;
+    }
+
+
+
 
     private class Node{
         int value;
